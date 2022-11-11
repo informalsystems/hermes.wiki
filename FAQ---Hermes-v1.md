@@ -47,3 +47,13 @@ Briefly, no. The default values in config.toml are not for production, they are 
  3. https://github.com/cephalopodequipment/config/blob/main/hermes/manual.toml
 
 For testnets, it depends on the networks. For Agoric specifically, here are some details: https://github.com/Agoric/agoric-sdk/blob/6b0deac341424da9b1e8badfbf307c37f16b4618/packages/pegasus/demo.md
+
+## How do I check the readiness/responsiveness of the full node?
+
+1. Run Hermes debug like below which will print the RPC requests sent by Hermes and then replicate the request manually (eg. using curl)
+
+  `RUST_LOG='tendermint_rpc=debug,ibc_relayer=debug,ibc_relayer_cli=debug' hermes start`
+
+2. Check `abci_info` of the full node
+
+  `curl <rpc_addr>/abci_info`
