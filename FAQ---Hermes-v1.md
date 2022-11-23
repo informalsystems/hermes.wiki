@@ -57,3 +57,25 @@ For testnets, it depends on the networks. For Agoric specifically, here are some
 2. Check `abci_info` of the full node
 
   `curl <rpc_addr>/abci_info`
+
+## Issue due to node not having a long enough history
+
+When clearing packets with Hermes, if there are multiple packets which are found but the command doesn't relay any packets, e.g.
+
+<img width="1325" alt="likecoin_issue" src="https://user-images.githubusercontent.com/43531661/203549178-31c3353f-512d-4f8b-a302-f47e00424d97.png">
+
+This could mean that the node used to retrieve the packets doesn’t have a history long enough.
+
+### Debug
+
+Verify how old the packets are by first retrieving the sequence number of a packet using:
+
+```
+hermes query packet pending-acks --chain likecoin-mainnet-2 --channel channel-3 --port transfer
+```
+
+Once the sequence number is retrieved, the Tx hash needs to be fetched by going to the following link: `https://mainnet-node.like.co/rpc/tx_search?query=%22send_packet.packet_sequence=%27<sequence_number>%27%22`
+
+Once you have the Tx hash, you can use mintscan to get information on the transaction, e.g. `https://www.mintscan.io/likecoin/txs/<Tx hash>`
+
+If the packet is indeed too old, one solution would be to use an Archival Node to clear the pending packets.
