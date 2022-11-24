@@ -79,3 +79,6 @@ Once the sequence number is retrieved, the Tx hash needs to be fetched by going 
 Once you have the Tx hash, you can use mintscan to get information on the transaction, e.g. `https://www.mintscan.io/likecoin/txs/<Tx hash>`
 
 If the packet is indeed too old, one solution would be to use an Archival Node to clear the pending packets.
+
+As of Hermes v1.2, for more information refer the `Uncleared packets` section added to the Hermes guide, under `Troubleshooting`, https://hermes.informal.systems/advanced/troubleshooting/cross-comp-config.html.  
+File permalink https://github.com/informalsystems/hermes/blob/master/guide/src/advanced/troubleshooting/cross-comp-config.md
