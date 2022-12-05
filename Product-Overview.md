@@ -37,3 +37,11 @@ Hermes is an IBC relayer. It is a central element of our mandate to build and op
     - Please get in touch with us at <hello@informal.systems>.
 
 Product owner: Adi Seredinschi [@adizere](https://github.com/adizere).
+
+## Tech debt
+
+- WIP
+
+## Onboarding material
+
+- WIP
