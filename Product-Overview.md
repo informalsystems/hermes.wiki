@@ -17,6 +17,10 @@ Hermes is an IBC relayer. It is a central element of our mandate to build and op
 - **Security:** There are no established security practices specifically for Hermes. Please direct your security reports to the [IBC-go repository](https://github.com/cosmos/ibc-go/security/policy) or see the "Who" section below.
     - Note: The [disclosure log](https://github.com/informalsystems/hermes/blob/master/docs/disclosure-log.md) documents problems we have uncovered while specifying and implementing Hermes. Some of the cases recorded there might have been fixed.
 
+## Planned work
+
+For internal use only: https://github.com/informalsystems/strategy/blob/main/2023/interchain-ibc.md.
+
 ## Tech debt
 
 - Architecture issues: [`label:relayer-next`](https://github.com/informalsystems/hermes/labels/relayer-next)
