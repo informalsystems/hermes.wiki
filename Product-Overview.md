@@ -28,10 +28,10 @@ Hermes is an IBC relayer. It is a central element of our mandate to build and op
 - Project board: WIP.
 
 ## Onboarding material
-
-- **Contributor guideline:** [contributing.md](https://github.com/informalsystems/hermes/blob/master/CONTRIBUTING.md)
+- If you are a Hermes user: Checkout the [user guide](https://hermes.informal.systems)
 - If you are a external contributor seeking to develop Hermes feature or fork: See these excellent [tutorials on IBC](https://tutorials.cosmos.network/academy/3-ibc/).
-- If you are an Informal employee, see [here](https://www.notion.so/informalsystems/IBC-rs-Knowledge-Base-a897298ccb454aac8e714ee058b9ed51#727aa6436bef4aa2a63c461fe249ece9).
+- If you are an Informal employee: See [here](https://www.notion.so/informalsystems/IBC-rs-Knowledge-Base-a897298ccb454aac8e714ee058b9ed51#727aa6436bef4aa2a63c461fe249ece9).
+- **Contributor guideline:** [contributing.md](https://github.com/informalsystems/hermes/blob/master/CONTRIBUTING.md)
 
 
 ## Contact information
