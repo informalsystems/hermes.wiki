@@ -37,7 +37,7 @@ Product owner: Adi Seredinschi [@adizere](https://github.com/adizere).
 ## Tech debt
 
 - Architecture issues: [`label:relayer-next`](https://github.com/informalsystems/hermes/labels/relayer-next)
-- Implementation issues: [`label:bug,code-hygiene`][https://github.com/informalsystems/hermes/issues?q=is%3Aopen+is%3Aissue+label%3Abug%2Ccode-hygiene]
+- Implementation issues: [`label:bug,code-hygiene`](https://github.com/informalsystems/hermes/issues?q=is%3Aopen+is%3Aissue+label%3Abug%2Ccode-hygiene)
 
 ## Onboarding material
 
