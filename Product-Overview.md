@@ -18,8 +18,6 @@ Hermes is an IBC relayer. It is a central element of our mandate to build and op
 - **Architecture:** For a high-level architectural description, see [architecture.md](https://github.com/informalsystems/hermes/blob/master/docs/architecture/architecture.md).
     - We use Architecture Decision Records (ADRs) to track major decisions on how the Hermes software is evolving. See [here](https://github.com/informalsystems/hermes/tree/master/docs/architecture#table-of-contents) all our ADRs.
 
-- **Contributor guideline:** [contributing.md](https://github.com/informalsystems/hermes/blob/master/CONTRIBUTING.md)
-
 - **QA:** Our testing regimen comprises 2 levels:
     1. We have integration tests covering various network binaries and with numerous test cases: https://github.com/informalsystems/hermes/tree/master/tools/test-framework
     2. We actively provide support to networks who test with Hermes in their CI/CD, for example [Gaia E2E tests](https://github.com/cosmos/gaia/blob/main/tests/e2e/e2e_ibc_test.go) or [Osmosis E2E tests](https://github.com/osmosis-labs/osmosis/tree/main/tests/e2e).
@@ -44,4 +42,5 @@ Product owner: Adi Seredinschi [@adizere](https://github.com/adizere).
 
 ## Onboarding material
 
+- **Contributor guideline:** [contributing.md](https://github.com/informalsystems/hermes/blob/master/CONTRIBUTING.md)
 - WIP
