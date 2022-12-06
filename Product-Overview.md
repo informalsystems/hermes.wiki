@@ -24,7 +24,8 @@ Hermes is an IBC relayer. It is a central element of our mandate to build and op
 
 ## Planned work
 
-For internal use only: https://github.com/informalsystems/strategy/blob/main/2023/interchain-ibc.md.
+- For internal use only: https://github.com/informalsystems/strategy/blob/main/2023/interchain-ibc.md.
+- Project board: WIP.
 
 ## Onboarding material
 
