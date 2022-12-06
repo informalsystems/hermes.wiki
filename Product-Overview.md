@@ -5,12 +5,7 @@ We build Hermes towards fulfilling Informal's Vision of _creating a secure, sust
 
 ## What
 
-Hermes is an IBC relayer. It is a central element of our mandate to build and operate robust node and relaying software to power the Interchain. The functionality consists of production-grade relaying software serving the full suite of [IBC protocol standards](https://github.com/cosmos/ibc#interchain-standards), among them:
-- ICS07 (Tendermint light client)
-- ICS20 (Fungible Token Transfer)
-- ICS27 (Interchain Accounts)
-- ICS28 (Cross-Chain Validation)
-- ICS29 (Relayer Incentivisation Mechanism)
+Hermes is an IBC relayer. It is a central element of our mandate to build and operate robust node and relaying software to power the Interchain. The functionality consists of production-grade relaying software serving the full suite of [IBC protocol standards](https://github.com/cosmos/ibc#interchain-standards), among them: ICS07 (Tendermint light client), ICS20 (Fungible Token Transfer), ICS27 (Interchain Accounts), ICS28 (Cross-Chain Validation), ICS29 (Relayer Incentivisation Mechanism).
 
 
 ## How
@@ -28,10 +23,8 @@ Hermes is an IBC relayer. It is a central element of our mandate to build and op
 
 Product owner: Adi Seredinschi [@adizere](https://github.com/adizere).
 
-- If you are a Hermes user:
-    - Please find a community of Hermes users on the **IBC Gang** Discord server [here](https://discord.gg/FqPe6nDS7w).
-- For general inquiries with Informal
-    - Please get in touch with us at <hello@informal.systems>.
+- If you are a Hermes user: Please find a community of Hermes users on the **IBC Gang** Discord server [here](https://discord.gg/FqPe6nDS7w).
+- For general inquiries with Informal: Please get in touch with us at <hello@informal.systems>.
 
 
 ## Tech debt
