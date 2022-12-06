@@ -88,3 +88,5 @@ File permalink https://github.com/informalsystems/hermes/blob/master/guide/src/a
 You can use Hermes to relay IBC packets between Wasm contracts on separate networks. External teams maintain excellent documentation on how to achieve this. Please visit:
 - https://github.com/0xekez/cw-ibc-example/#background
 - https://github.com/public-awesome/ics721/tree/main
+
+If you're a module/network developer, this is a great point to start: https://github.com/CosmWasm/cosmwasm/blob/main/IBC.md
