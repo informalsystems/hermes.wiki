@@ -82,3 +82,9 @@ If the packet is indeed too old, one solution would be to use an Archival Node t
 
 As of Hermes v1.2, for more information refer the `Uncleared packets` section added to the Hermes guide, under `Troubleshooting`, https://hermes.informal.systems/advanced/troubleshooting/cross-comp-config.html.  
 File permalink https://github.com/informalsystems/hermes/blob/master/guide/src/advanced/troubleshooting/cross-comp-config.md
+
+## CosmWasm relaying
+
+You can use Hermes to relay IBC packets between Wasm contracts on separate networks. External teams maintain excellent documentation on how to achieve this. Please visit:
+- https://github.com/0xekez/cw-ibc-example/#background
+- https://github.com/public-awesome/ics721/tree/main
