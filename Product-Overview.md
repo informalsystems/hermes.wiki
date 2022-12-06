@@ -20,21 +20,19 @@ Hermes is an IBC relayer. It is a central element of our mandate to build and op
 
 - **QA:** Our testing regimen comprises 2 levels:
     1. We have integration tests covering various network binaries and with numerous test cases: https://github.com/informalsystems/hermes/tree/master/tools/test-framework
-    2. We actively provide support to networks who test with Hermes in their CI/CD, for example [Gaia E2E tests](https://github.com/cosmos/gaia/blob/main/tests/e2e/e2e_ibc_test.go) or [Osmosis E2E tests](https://github.com/osmosis-labs/osmosis/tree/main/tests/e2e).
+    2. We provide support to networks who test with Hermes in their CI/CD, for example [Gaia E2E tests](https://github.com/cosmos/gaia/blob/main/tests/e2e/e2e_ibc_test.go) or [Osmosis E2E tests](https://github.com/osmosis-labs/osmosis/tree/main/tests/e2e).
 - **Security:** There are no established security practices specifically for Hermes. Please direct your security reports to the [IBC-go repository](https://github.com/cosmos/ibc-go/security/policy) or see the "Who" section below.
     - Note: The [disclosure log](https://github.com/informalsystems/hermes/blob/master/docs/disclosure-log.md) documents problems we have uncovered while specifying and implementing Hermes. Some of the cases recorded there might have been fixed.
 
 ## Who
 
-- If you are a developer:
-    - For feature requests or submitting a bug, we actively maintain and triage the [issues in this repository](https://github.com/informalsystems/hermes/issues), so that would be the best place.
-    - The present Wiki and the [Discussions](https://github.com/informalsystems/hermes/discussions) in this repository are a place to start if you're looking for development help.
+Product owner: Adi Seredinschi [@adizere](https://github.com/adizere).
+
 - If you are a Hermes user:
     - Please find a community of Hermes users on the **IBC Gang** Discord server [here](https://discord.gg/FqPe6nDS7w).
 - For general inquiries with Informal
     - Please get in touch with us at <hello@informal.systems>.
 
-Product owner: Adi Seredinschi [@adizere](https://github.com/adizere).
 
 ## Tech debt
 
@@ -43,4 +41,8 @@ Product owner: Adi Seredinschi [@adizere](https://github.com/adizere).
 ## Onboarding material
 
 - **Contributor guideline:** [contributing.md](https://github.com/informalsystems/hermes/blob/master/CONTRIBUTING.md)
-- WIP
+- If you are a external contributor seeking to develop Hermes feature or fork:
+    - For feature requests or submitting a bug, we actively maintain and triage the [issues in this repository](https://github.com/informalsystems/hermes/issues), so that would be the best place.
+    - The present Wiki and the [Discussions](https://github.com/informalsystems/hermes/discussions) in this repository are a place to start if you're looking for development help.
+    - See also these excellent [tutorials on IBC](https://tutorials.cosmos.network/academy/3-ibc/)
+- If you are an Informal employee, see [here](https://www.notion.so/informalsystems/IBC-rs-Knowledge-Base-a897298ccb454aac8e714ee058b9ed51#727aa6436bef4aa2a63c461fe249ece9)
