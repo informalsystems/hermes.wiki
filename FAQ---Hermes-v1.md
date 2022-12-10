@@ -45,6 +45,7 @@ Briefly, no. The default values in config.toml are not for production, they are 
  1. https://github.com/clemensgg/RELAYER-dev-crew/blob/main/HERMES/omniflix/relayer-doc.md
  2. https://github.com/notional-labs/notional/blob/master/relaying/hermes/all-ibc.toml
  3. https://github.com/cephalopodequipment/config/blob/main/hermes/manual.toml
+ 4. https://github.com/bro-n-bro/bro_infra/blob/main/docs/hermes_config.toml
 
 For testnets, it depends on the networks. For Agoric specifically, here are some details: https://github.com/Agoric/agoric-sdk/blob/6b0deac341424da9b1e8badfbf307c37f16b4618/packages/pegasus/demo.md
 
