@@ -1,6 +1,6 @@
 ## ICS31 Cross-Chain Queries
 
-## Overview
+### Overview
 
 This section will give you a walkthrough on how to test Cross-Chain Queries using a Stride and Gaia chain.
 
