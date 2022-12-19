@@ -14,7 +14,7 @@ In order to test the Cross-Chain Queries the following are required:
 
 ```
 [global]
-log_level = 'trace'
+log_level = 'info'
 
 [mode]
 
