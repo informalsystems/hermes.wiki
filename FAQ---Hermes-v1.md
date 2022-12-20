@@ -91,3 +91,18 @@ You can use Hermes to relay IBC packets between Wasm contracts on separate netwo
 - https://github.com/public-awesome/ics721/tree/main
 
 If you're a module/network developer, this is a great point to start: https://github.com/CosmWasm/cosmwasm/blob/main/IBC.md
+
+## Misbehaviour handling notes
+
+Hermes has a misbehaviour detection mechanism. By default, this is [disabled](https://github.com/informalsystems/hermes/blob/0daa3e16431e748c96a3fa4ad5e9698074e09060/config.toml#L27). Setting it to `true` will make Hermes monitor all the IBC clients underlying all channels on which it is actively relaying packets.
+
+At a high level, misbehaviour detection works as follows:
+
+1. given a IBC client X
+    1. suppose client X is hosted on network Hub
+    1. suppose client X verifies headers of network Osmosis
+1. given a header H1 at height `h` that client X installed (this header appears in events that Hub nodes are emitting on the Websocket, which Hermes receives)
+1. given header H2 of height `h` that a full node of Osmosis reports to have
+1. Hermes cross-checks that H1 == H2
+    1. if the two headers are equal, all good
+    1. if they're not equal, that's an evidence of misbehaviour, concretely there was a fork of Osmosis, of the client X was tricked to install a bad header, hence client X should be frozen
