@@ -6,6 +6,12 @@ We build Hermes towards fulfilling Informal's Vision of _creating a secure, sust
 
 Hermes is an IBC relayer. It is a central element of our mandate to build and operate robust node and relaying software to power the Interchain. The functionality consists of production-grade relaying software serving the full suite of [IBC protocol standards](https://github.com/cosmos/ibc#interchain-standards), among them: ICS07 (Tendermint light client), ICS20 (Fungible Token Transfer), ICS27 (Interchain Accounts), ICS28 (Cross-Chain Validation), ICS29 (Relayer Incentivisation Mechanism).
 
+## Current Hermes initiatives
+
+The Hermes team, in between actively maintaining the current iteration of Hermes, is also working on some long-running initiatives that each seek to address a substantial pain point. Such initiatives include:
+1. The **Relayer-Next** project: This effort involves re-architecting Hermes' back end for the purpose of making it much more flexible and composable. This new back end is currently called the Relayer Framework, though we may have to come up with a better name for it in the future. You can read more about this initiative here.
+2. The IBC Node project: This initiative aims to implement a PostgreSQL indexer that will serve the purpose of relieving network pressure on validators and relayer operators, with the ultimate goal of reducing the costs that validators and operators incur as part of contributing to the Cosmos network. 
+
 ## How is Hermes implemented?
 
 - **Architecture:** For a high-level architectural description, see [architecture.md](https://github.com/informalsystems/hermes/blob/master/docs/architecture/architecture.md).
