@@ -1,6 +1,6 @@
 ## Why are we building Hermes?
 
-We build Hermes towards fulfilling Informal's Vision of _creating a secure, sustainable and scalable Interchain serviced by the Cosmos Hub_. Our contribution is towards solving the problem that existing infrastructure is fragile and cannot support 10x growth in networks or traffic.
+We build Hermes towards fulfilling Informal's Vision of _creating a secure, sustainable, and scalable Interchain serviced by the Cosmos Hub_. Our contribution is towards solving the problem that existing infrastructure is fragile and cannot support 10x growth in networks or traffic.
 
 ## What functionality is currently implemented in Hermes?
 
