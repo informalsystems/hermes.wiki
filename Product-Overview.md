@@ -9,7 +9,7 @@ Hermes is an IBC relayer. It is a central element of our mandate to build and op
 ## Current Hermes initiatives
 
 The Hermes team, in between actively maintaining the current iteration of Hermes, is also working on some long-running initiatives that each seek to address a substantial pain point. Such initiatives include:
-1. The **Relayer-Next** project, involves re-architecting Hermes' back end for the purpose of making it much more flexible and composable. This new back end is currently called the Relayer Framework, though we may have to come up with a better name for it in the future. You can read more about this initiative here.
+1. The **Relayer-Next** project, which involves re-architecting Hermes' back end for the purpose of making it much more flexible and composable. This new back end is currently called the Relayer Framework, though we may have to come up with a better name for it in the future.
 2. The **IBC Node** project, which aims to implement a PostgreSQL indexer that will serve the purpose of relieving network pressure on validators and relayer operators, with the ultimate goal of reducing the costs that validators and operators incur as part of contributing to the Cosmos network. 
 
 ## How is Hermes implemented?
