@@ -11,3 +11,6 @@ While the hope is that such a re-architected relayer back end will lead to a mor
 - [x] Message batching 
 - [ ] Solomachine-Solomachine relaying
 - [ ] Cosmos-Solomachine relaying
+
+## How is the relayer framework implemented?
+
