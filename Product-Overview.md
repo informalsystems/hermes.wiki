@@ -9,7 +9,7 @@ Hermes is an IBC relayer. It is a central element of our mandate to build and op
 ## Current Hermes initiatives
 
 The Hermes team, in between actively maintaining the current iteration of Hermes, is also working on some long-running initiatives that each seek to address a substantial pain point. Such initiatives include:
-1. The **Relayer-Next** project, which involves re-architecting Hermes' back end for the purpose of making it more flexible and composable. The goal is to eventually provide a library that allows relayer developers to easily create and customize relayer instances for all sorts of different relaying use-cases.
+1. The [**Relayer-Next**][relayer-next] project, which involves re-architecting Hermes' back end for the purpose of making it more flexible and composable. The goal is to eventually provide a library that allows relayer developers to easily create and customize relayer instances for all sorts of different relaying use-cases.
 2. The **IBC Node** project, which aims to implement a PostgreSQL indexer that will serve the purpose of relieving network pressure on validators and relayer operators, with the ultimate goal of reducing the costs that validators and operators incur as part of contributing to the Cosmos network. 
 
 ## How is Hermes implemented?
@@ -45,3 +45,5 @@ The Hermes team, in between actively maintaining the current iteration of Hermes
 - Product owner: Adi Seredinschi [@adizere](https://github.com/adizere).
 - If you are a Hermes user: Please find a community of Hermes users on the **IBC Gang** Discord server [here](https://discord.gg/FqPe6nDS7w).
 - For general inquiries with Informal: Please get in touch with us at <hello@informal.systems>.
+
+[relayer-next]: https://github.com/informalsystems/hermes/wiki/Relayer-Next-Overview
