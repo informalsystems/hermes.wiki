@@ -7,6 +7,8 @@
 
 ### Zoom recording
 
+__15.02.23__
+
 https://us02web.zoom.us/rec/share/anSxjto46miPeuPsW1TxUIwdp3YFncMKcUAH5g1eEX8vQCoWZtgLackSpvO8_rO1.ZR_LTNw8FxFkCbpN
 
 Please contact Luca Joss for the recording's password:
