@@ -25,7 +25,7 @@ The relay context is special in that it contains two chain sub-contexts, the sou
 
 In addition to the source and destination chain contexts, the relay context also has two dynamic context parameters: the _target_ chain context, and the _counterparty_ chain context. These denote which chain context the relay context is currently targeting. For example, if the relay context were to send messages to the source chain context, then the target chain context would be the source chain. This helps to differentiate the different kinds of chains the relay context is interacting with, and helps to avoid coding errors caused by mistaking one chain with another.
 
-[relay-context]: https://github.com/informalsystems/hermes/blob/soares/relayer-next/crates/relayer-framework/src/base/relay/mod.rs
-[chain-context]: https://github.com/informalsystems/hermes/blob/soares/relayer-next/crates/relayer-framework/src/base/chain/mod.rs
-[tx-context]: https://github.com/informalsystems/hermes/blob/soares/relayer-next/crates/relayer-framework/src/base/transaction/mod.rs
+[relay-context]: https://github.com/informalsystems/hermes/blob/soares/relayer-next/crates/relayer-components/src/base/relay/mod.rs
+[chain-context]: https://github.com/informalsystems/hermes/blob/soares/relayer-next/crates/relayer-components/src/chain/mod.rs
+[tx-context]: https://github.com/informalsystems/hermes/blob/soares/relayer-next/crates/relayer-components/src/base/transaction/mod.rs
 
