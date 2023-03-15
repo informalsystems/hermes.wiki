@@ -1,3 +1,5 @@
+## Overview
+
 In this document, we give a high-level picture of the possible concurrency
 architectures that can be be adopted for Hermes relayer v2. The relayer
 framework makes it possible to implement _modular_ concurrency, and allows
@@ -35,6 +37,8 @@ mistaking one chain with another chain.
 To help visualize the concurrency architecture, a lot of details are omitted
 regarding _how_ the relayer performs the operations. Instead, we focus on the steps
 that the relayer will take for specific use cases.
+
+- [Excalidraw Diagrams](https://app.excalidraw.com/l/4XqkU6POmGI/9oNGlMca2wF)
 
 ## Single chain event source with one relay context
 
