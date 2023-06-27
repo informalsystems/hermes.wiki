@@ -29,3 +29,7 @@ In addition to the source and destination chain contexts, the relay context also
 [chain-context]: https://github.com/informalsystems/hermes/blob/soares/relayer-next/crates/relayer-components/src/chain/mod.rs
 [tx-context]: https://github.com/informalsystems/hermes/blob/soares/relayer-next/crates/relayer-components/src/base/transaction/mod.rs
 
+
+## In Depth Articles
+
+- [Concurrency Architecture](https://github.com/informalsystems/hermes/wiki/RelayerNext-Concurrency-Architectures)
